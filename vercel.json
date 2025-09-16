@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://tutor-calendars.whereby.com/tutor-calendars6f96423d-b6d1-489c-a34f-2dae46e09bdb?roomKey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZWV0aW5nSWQiOiIxMTA0MTk1MTQiLCJyb29tUmVmZXJlbmNlIjp7InJvb21OYW1lIjoiL3R1dG9yLWNhbGVuZGFyczZmOTY0MjNkLWI2ZDEtNDg5Yy1hMzRmLTJkYWU0NmUwOWJkYiIsIm9yZ2FuaXphdGlvbklkIjoiMzI1MDA5In0sImlzcyI6Imh0dHBzOi8vYWNjb3VudHMuc3J2LndoZXJlYnkuY29tIiwiaWF0IjoxNzU4MDA1Njc1LCJyb29tS2V5VHlwZSI6Im1lZXRpbmdIb3N0In0.aa0o_4wJ_GHTsYOq1ThEz6ACng4DzFhSXkzj9Le8aw8/$1"
+ }
+  ]
+}
